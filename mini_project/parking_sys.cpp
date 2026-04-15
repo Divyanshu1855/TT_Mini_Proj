@@ -439,12 +439,7 @@ int main() {
         } else if (choice == 4) {
             lot.showParkedVehicles();
 
-        } else if (choice == 5) {
-            string plate;
-            cout << "Enter plate number: ";
-            getline(cin, plate);
-            for (int i = 0; i < (int)plate.length(); i++) plate[i] = toupper(plate[i]);
-            lot.searchVehicle(plate);
+        } 
 
        
 
