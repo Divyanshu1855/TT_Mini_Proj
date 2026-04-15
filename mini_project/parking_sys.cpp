@@ -446,17 +446,7 @@ int main() {
             for (int i = 0; i < (int)plate.length(); i++) plate[i] = toupper(plate[i]);
             lot.searchVehicle(plate);
 
-        } else if (choice == 6) {
-            lot.showReport();
-
-        } else if (choice == 0) {
-            cout << "\nThank you for using Smart Parking. Goodbye!" << endl;
-
-        } else {
-            cout << "Invalid choice. Please try again." << endl;
-        }
-
-    } while (choice != 0);
+       
 
     return 0;
 }
